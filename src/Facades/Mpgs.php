@@ -1,6 +1,6 @@
 <?php
 
-namespace Vendor\Mpgs\Facades;
+namespace Omraannn\Mpgs\Facades;
 
 use Illuminate\Support\Facades\Facade;
 

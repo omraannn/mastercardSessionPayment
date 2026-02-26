@@ -1,6 +1,6 @@
 <?php
 
-namespace Vendor\Mpgs;
+namespace Omraannn\Mpgs;
 
 /**
  * Simplified merchant configuration object used by the package.

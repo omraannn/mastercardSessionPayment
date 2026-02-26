@@ -1,6 +1,6 @@
 <?php
 
-namespace Vendor\Mpgs;
+namespace Omraannn\Mpgs;
 
 class ResponseParser
 {

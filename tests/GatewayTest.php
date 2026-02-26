@@ -1,13 +1,13 @@
 <?php
 
 use Orchestra\Testbench\TestCase;
-use Vendor\Mpgs\Gateway;
+use Omraannn\Mpgs\Gateway;
 
 class GatewayTest extends TestCase
 {
     protected function getPackageProviders($app)
     {
-        return [\Vendor\Mpgs\MpgsServiceProvider::class];
+        return [\Omraannn\Mpgs\MpgsServiceProvider::class];
     }
 
     protected function getEnvironmentSetUp($app)
