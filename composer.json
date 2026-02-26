@@ -1,20 +1,20 @@
 {
-    "name": "vendor/mpgs-laravel",
+    "name": "omraannn/mpgs-laravel",
     "description": "Laravel wrapper for Mastercard Payment Gateway Services (MPGS)",
     "type": "library",
     "license": "MIT",
     "autoload": {
         "psr-4": {
-            "Vendor\\Mpgs\\": "src/"
+            "Omraannn\\Mpgs\\": "src/"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "Vendor\\Mpgs\\MpgsServiceProvider"
+                "Omraannn\\Mpgs\\MpgsServiceProvider"
             ],
             "aliases": {
-                "Mpgs": "Vendor\\Mpgs\\Facades\\Mpgs"
+                "Mpgs": "Omraannn\\Mpgs\\Facades\\Mpgs"
             }
         }
     },
