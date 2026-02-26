@@ -1,6 +1,6 @@
 <?php
 
-namespace Vendor\Mpgs;
+namespace Omraannn\Mpgs;
 
 /**
  * Responsible for communicating with the MPGS gateway.

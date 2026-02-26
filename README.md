@@ -21,16 +21,16 @@ sessions.
     }
 ],
 "require": {
-    "vendor/mpgs-laravel": "*"
+    "omraannn/mpgs-laravel": "*"
 }
 ```
 
-2. Run `composer update vendor/mpgs-laravel`.
+2. Run `composer update omraannn/mpgs-laravel`.
 
 3. Publish configuration:
 
 ```bash
-php artisan vendor:publish --provider="Vendor\Mpgs\MpgsServiceProvider" --tag=config
+php artisan vendor:publish --provider="Omraannn\Mpgs\MpgsServiceProvider" --tag=config
 ```
 
 4. Set your MPGS credentials in `.env`:
@@ -55,7 +55,7 @@ MPGS_VERIFY_HOST=1
 ## Usage
 
 You may use the facade anywhere in your application or inject
-`\Vendor\Mpgs\Gateway` in your constructors.
+`\Omraannn\Mpgs\Gateway` in your constructors.
 
 ```php
 use Mpgs;
